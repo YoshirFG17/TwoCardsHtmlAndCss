@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif
+}
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 100px;
+}
+.slot{
+    width: 700px;
+    background-color: gainsboro;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+}
+.izquierda{
+    width: 35%;
+    background-color: gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.izquierda img{
+    width: 250px;
+    height: 250px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.derecha{
+    background-color: gainsboro;
+    width: 65%;
+    padding: 30px
+}
+p , h2{
+    background-color: gainsboro;
+}
+
+
+
